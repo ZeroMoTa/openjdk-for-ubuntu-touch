@@ -1,0 +1,4 @@
+#!/bin/bash
+echo 'export JAVA_HOME=/opt/click.ubuntu.com/openjdk.jin/current/lib/aarch64-linux-gnu' >> ~/.bashrc
+echo 'export PATH=$JAVA_HOME/bin:$PATH' >> ~/.bashrc
+source ~/.bashrc

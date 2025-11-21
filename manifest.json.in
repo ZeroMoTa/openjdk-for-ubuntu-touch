@@ -1,0 +1,15 @@
+{
+    "name": "openjdk.jin",
+    "description": "OpenJDK21",
+    "architecture": "@CLICK_ARCH@",
+    "title": "OpenJDK",
+    "hooks": {
+        "openjdk": {
+            "apparmor": "openjdk.apparmor",
+            "desktop":  "openjdk.desktop"
+        }
+    },
+    "version": "21.0.2",
+    "maintainer": "jin <399174390@qq.com>",
+    "framework" : "@CLICK_FRAMEWORK@"
+}
